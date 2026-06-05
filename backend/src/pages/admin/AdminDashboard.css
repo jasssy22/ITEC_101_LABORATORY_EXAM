@@ -1,0 +1,113 @@
+.dashboard-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.dashboard-table-wrapper {
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.dashboard-table th {
+  padding: 15px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+.dashboard-table td {
+  padding: 15px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border);
+}
+
+.dashboard-table tr:last-child td {
+  border-bottom: none;
+}
+
+.table-img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: var(--transition);
+}
+
+.status-badge.sold {
+  background: rgba(230, 57, 70, 0.15);
+  color: var(--accent);
+  border-color: rgba(230, 57, 70, 0.3);
+}
+
+.status-badge.available {
+  background: rgba(0, 216, 120, 0.15);
+  color: #00d878;
+  border-color: rgba(0, 216, 120, 0.3);
+}
+
+.status-badge:hover {
+  transform: scale(1.05);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.edit-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+.edit-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+.delete-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+.text-accent {
+  color: var(--accent);
+}
+.py-4 {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+}
+.text-center {
+  text-align: center;
+}

@@ -1,0 +1,40 @@
+.admin-login-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 200px); /* Adjust based on navbar/footer height */
+}
+
+.admin-login-card {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+.admin-login-title {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.admin-login-title span {
+  color: var(--accent);
+}
+
+.admin-login-error {
+  background: rgba(230, 57, 70, 0.1);
+  color: var(--accent);
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  text-align: center;
+  border: 1px solid rgba(230, 57, 70, 0.3);
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 10px;
+}

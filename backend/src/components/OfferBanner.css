@@ -1,0 +1,332 @@
+/* OfferBanner.css */
+
+.offer-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a0808 0%, #1c0707 40%, #0e0e0e 100%);
+  border-top: 1px solid var(--accent-glow);
+  border-bottom: 1px solid var(--accent-glow);
+  padding: 56px 0;
+}
+
+.offer-banner__glow {
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.offer-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+/* Left */
+.offer-banner__left {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.offer-banner__icon-wrap {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  background: var(--gradient-accent);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #fff;
+  box-shadow: 0 4px 20px var(--accent-glow);
+  margin-top: 4px;
+}
+
+.offer-banner__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px 0;
+}
+
+.offer-banner__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 12px 0;
+  color: #fff;
+}
+
+.offer-banner__title span {
+  color: var(--accent);
+}
+
+.offer-banner__desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.65;
+  margin: 0 0 18px 0;
+  max-width: 480px;
+}
+
+.offer-banner__desc strong {
+  color: var(--accent-secondary);
+}
+
+.offer-banner__perks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.offer-banner__perks li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.offer-banner__check {
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+/* Right */
+.offer-banner__right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.offer-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--gradient-accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  border: none;
+  white-space: nowrap;
+  transition: filter 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 24px var(--accent-glow);
+}
+
+.offer-banner__btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px var(--accent-glow);
+  color: #fff;
+}
+
+.offer-banner__note {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .offer-banner__inner {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .offer-banner__title {
+    font-size: 1.3rem;
+  }
+
+  .offer-banner__right {
+    width: 100%;
+  }
+
+  .offer-banner__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+/* OfferBanner.css */
+
+.offer-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a0808 0%, #1c0707 40%, #0e0e0e 100%);
+  border-top: 1px solid var(--accent-glow);
+  border-bottom: 1px solid var(--accent-glow);
+  padding: 56px 0;
+}
+
+.offer-banner__glow {
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.offer-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+/* Left */
+.offer-banner__left {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.offer-banner__icon-wrap {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  background: var(--gradient-accent);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #fff;
+  box-shadow: 0 4px 20px var(--accent-glow);
+  margin-top: 4px;
+}
+
+.offer-banner__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px 0;
+}
+
+.offer-banner__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 12px 0;
+  color: #fff;
+}
+
+.offer-banner__title span {
+  color: var(--accent);
+}
+
+.offer-banner__desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.65;
+  margin: 0 0 18px 0;
+  max-width: 480px;
+}
+
+.offer-banner__desc strong {
+  color: var(--accent-secondary);
+}
+
+.offer-banner__perks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.offer-banner__perks li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.offer-banner__check {
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+/* Right */
+.offer-banner__right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.offer-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--gradient-accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  border: none;
+  white-space: nowrap;
+  transition: filter 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 4px 24px var(--accent-glow);
+}
+
+.offer-banner__btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px var(--accent-glow);
+  color: #fff;
+}
+
+.offer-banner__note {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .offer-banner__inner {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .offer-banner__title {
+    font-size: 1.3rem;
+  }
+
+  .offer-banner__right {
+    width: 100%;
+  }
+
+  .offer-banner__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

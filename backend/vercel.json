@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/backend/(.*)",
+      "destination": "https://buyandsellcar-production.up.railway.app/backend/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

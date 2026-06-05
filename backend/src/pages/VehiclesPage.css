@@ -1,0 +1,138 @@
+.vehicles-controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.vehicles-search {
+  flex: 1;
+  min-width: 250px;
+  position: relative;
+}
+
+.vehicles-search__icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.vehicles-search__input {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.vehicles-search__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.vehicles-controls__right {
+  display: flex;
+  gap: 12px;
+}
+
+.vehicles-sort {
+  min-width: 180px;
+  padding: 14px 16px;
+}
+
+.vehicles-filter-btn {
+  position: relative;
+}
+
+.vehicles-filter-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.vehicles-filter-count {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* Filters Panel */
+.vehicles-filters {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.vehicles-filters__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.vehicles-clear-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  padding: 8px 16px;
+  background: rgba(247, 37, 133, 0.1);
+  color: var(--accent-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.vehicles-clear-btn:hover {
+  background: rgba(247, 37, 133, 0.2);
+}
+
+/* Results */
+.vehicles-results__count {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.vehicles-results__count strong {
+  color: var(--accent);
+}
+
+.vehicles-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.vehicles-empty p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .vehicles-controls {
+    flex-direction: column;
+  }
+
+  .vehicles-controls__right {
+    width: 100%;
+  }
+
+  .vehicles-sort {
+    flex: 1;
+  }
+
+  .vehicles-filters__grid {
+    grid-template-columns: 1fr;
+  }
+}
